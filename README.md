@@ -26,6 +26,18 @@ With animations enabled, mice can explore together, groom, eat, drink and rest. 
 
 On a touchscreen, use the stick to walk, swipe to look and tap the highlighted action. The 3D room needs WebGL 2. You can also choose the illustrated view from the room menu.
 
+## Cage changes
+
+Look through the clear front for dark droppings, scattered food and standing water. In this game's animal room, a cage needs changing if food scraps and droppings together cover **more than 50% of the bedding**. Exactly half does not trigger a change. **A flood always needs a change**, even with very little waste. In a real facility, follow your local procedures and veterinary guidance.
+
+During Daily care or Story rounds, choose **Change cage** on a pulled cage or in the Cage check to start a change whenever needed. Carry the cage to the station, prepare the clean tray, transfer each mouse and check the tags, bottle and lid. You can cancel before the first transfer. The game remembers which mice you have moved. If you change the cage early, finish WFACE using the **Pre-change view**. The fresh cage stays clean.
+
+## Touch and sound
+
+Push the thumbstick slightly for small steps or farther to walk faster. Swipe with your other thumb to turn as you walk. Lifting your thumb stops movement. Tap the highlighted action to approach a station or interact with it.
+
+A quiet fan hum starts after the first tap, click or keypress in the room. It fades when you leave the tab. Turn off **Lab fans** in Settings to keep the other sound effects, or mute the entire game.
+
 ## Saves and offline play
 
 Progress stays in the browser on your device. For offline play, download this repository as a ZIP, extract it and open `index.html`. The offline file and the hosted game have separate saves.
