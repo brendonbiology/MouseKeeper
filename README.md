@@ -14,8 +14,15 @@ You’ve just landed your first job caring for laboratory mice. On the morning r
 | Walk | W A S D |
 | Look around | Drag or use the arrow keys |
 | Approach or use an object | Click it or press E |
+| Inspect a pulled cage from all sides, above or below | Drag or use arrows. Press 0 for the front |
+| Pause while carrying for a closer look | F or Inspect 360°. E resumes carrying |
+| Open the care log or story journal | Tab in the room |
 | Open the shift clipboard | T |
+| Choose nesting material | 1 for a paper puck, 2 for a nesting square |
+| Move a mouse | Select the mouse or its moving tag, then the clean cage. E follows the prompt |
 | Get help | H |
+
+With animations enabled, mice can explore together, groom, eat, drink and rest. At the changing station only the mouse in your tunnel stops roaming. During guided room chores, E walks to the target and performs one step. You can still walk over and use each object yourself.
 
 On a touchscreen, use the stick to walk, swipe to look and tap the highlighted action. The 3D room needs WebGL 2. You can also choose the illustrated view from the room menu.
 
