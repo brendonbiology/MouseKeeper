@@ -1,6 +1,6 @@
 # Mousekeeper
 
-**[Play Mousekeeper in your browser](https://brendonbiology.github.io/Mousekeeper/)**
+**[Play Mousekeeper in your browser](https://brendonbiology.github.io/MouseKeeper/)**
 
 You’ve just landed your first job caring for laboratory mice. On the morning rounds, a cage card says the water bottle is full. Look through the front of the cage. Does the card match what you see?
 
