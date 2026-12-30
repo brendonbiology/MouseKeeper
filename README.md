@@ -36,6 +36,10 @@ During Daily care or Story rounds, choose **Change cage** on a pulled cage or in
 
 Push the thumbstick slightly for small steps or farther to walk faster. Swipe with your other thumb to turn as you walk. Lifting your thumb stops movement. Tap the highlighted action to approach a station or interact with it.
 
+Tap a mouse in a pulled cage to inspect it. **Show tags** gives you a still view for counting. Use **Next mouse** during a routine Animal check to switch between mice without having to aim at a small tag.
+
+At the changing station, tap a supply in the top row and then tap the clean cage. Once the cage is ready, that row shows the ear tags. Tap any available tag to pick up that mouse, then tap the clean cage to place it. A check mark shows which mice have arrived. You can also drag a moving mouse directly between cages.
+
 A quiet fan hum starts after the first tap, click or keypress in the room. It fades when you leave the tab. Turn off **Lab fans** in Settings to keep the other sound effects, or mute the entire game.
 
 ## Saves and offline play
